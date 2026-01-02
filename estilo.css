@@ -1,0 +1,40 @@
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #007A0A;
+background: linear-gradient(270deg, rgba(0, 122, 10, 1) 8%, rgba(4, 201, 20, 1) 64%, rgba(2, 173, 16, 1) 100%);
+}
+
+nav li{
+    display: inline-flex;
+    padding: 10px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+}
+
+nav li:hover{
+    background-color: #02bf12;
+}
+
+body{
+    background-color: #fffae4;
+}
+
+footer{
+        background: #007A0A;
+background: linear-gradient(270deg, rgba(0, 122, 10, 1) 8%, rgba(4, 201, 20, 1) 64%, rgba(2, 173, 16, 1) 100%);
+}
+
+h5{
+    text-align: right;
+    font-size: 14pt;
+}
+
+h4{
+    font-size: 12pt;
+}  
